@@ -1,0 +1,9 @@
+langchain
+chromadb
+sentence-transformers
+transformers
+torch
+pypdf
+gradio
+scikit-learn
+numpy
